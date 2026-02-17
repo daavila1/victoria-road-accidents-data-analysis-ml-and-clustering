@@ -160,7 +160,7 @@ Preventive measures could include:
 - Public awareness campaigns during peak travel periods
 
 ## 6. 🚗 Full Analysis
-The complete analysis is available in the [Jupyter Notebook](inlcude-some-link) included in this repository.
+The complete analysis is available in the [Jupyter Notebook](https://github.com/daavila1/victoria-road-accidents-data-analysis-ml-and-clustering/blob/main/notebooks/vitoria-road-crash-analysis.ipynb) included in this repository.
 
 The notebook is fully structured, modularized by sections, and extensively commented to ensure clarity, transparency, and reproducibility. Each stage of the pipeline, from data cleaning and exploratory analysis to modeling and interpretation, is documented. 
 
